@@ -1,3 +1,5 @@
+[![Continuous Integration](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml/badge.svg)](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml)
+
 # `actions/attest-build-provenance`
 
 [![Public-Good Sigstore Prober](https://github.com/actions/attest-build-provenance/actions/workflows/prober-public-good.yml/badge.svg)](https://github.com/actions/attest-build-provenance/actions/workflows/prober-public-good.yml)
