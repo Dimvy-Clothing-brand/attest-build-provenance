@@ -1,4 +1,4 @@
-[![Continuous Integration](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml/badge.svg)](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml)
+)[![Continuous Integration](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml)
 
 # Attest Build Provenance GitHub Action
 
