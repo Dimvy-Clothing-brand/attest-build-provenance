@@ -1,3 +1,5 @@
+[![Continuous Integration](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml/badge.svg)](https://github.com/Dimvy-Clothing-brand/attest-build-provenance/actions/workflows/ci.yml)
+
 # Attest Build Provenance GitHub Action
 
 Generate signed build provenance attestations for workflow artifacts, powered by the [`@actions/attest`](https://github.com/actions/attest) package.
